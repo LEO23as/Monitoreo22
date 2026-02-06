@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Monitoreo</string>
+    <string name="google_maps_key" translatable="false">AIzaSyBK3hmQTQ5T-H9IJSkdkEMI31MnH6XCK2E</string>
+</resources>
